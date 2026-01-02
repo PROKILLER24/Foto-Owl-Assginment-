@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@instantdb/react": "^0.22.96"
+  }
+}
